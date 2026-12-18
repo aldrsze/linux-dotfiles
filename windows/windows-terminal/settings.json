@@ -36,7 +36,7 @@
                 "builtinGlyphs": false,
                 "face": "JetBrainsMono Nerd Font"
             },
-            "opacity": 50,
+            "opacity": 80,
             "padding": "10",
             "startingDirectory": "%USERPROFILE%",
             "useAcrylic": true
