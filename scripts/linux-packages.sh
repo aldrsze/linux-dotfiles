@@ -14,3 +14,4 @@ done
 
 # Without this the Nerd Font glyphs stay as boxes until you log in again.
 fc-cache -fv
+read -r -p "Press Enter to close..."

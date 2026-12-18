@@ -33,3 +33,4 @@ done
 
 # VSCodium: the Linux settings, which have no Windows-only keys.
 link "$repo/.config/VSCodium/User/settings.json" "$HOME/.config/VSCodium/User/settings.json"
+read -r -p "Press Enter to close..."
