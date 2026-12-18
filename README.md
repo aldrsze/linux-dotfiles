@@ -26,7 +26,7 @@ first. Restart the terminal when they finish.
 linux/     i3, polybar, alacritty, rofi, btop, cava, bash, xinit
 windows/   Windows Terminal, PowerShell, Oh My Posh, VSCodium
 shared/    VSCodium settings used on both systems
-scripts/   One installer per platform, plus two shared ones
+scripts/   One setup and one packages script per platform
 ```
 
 ## Scripts
@@ -34,7 +34,7 @@ scripts/   One installer per platform, plus two shared ones
 | Script | What it does |
 | --- | --- |
 | `linux-packages.sh` | Installs Arch packages with `pacman`, then `fc-cache -fv` |
-| `linux-setup.sh` | Symlinks the Linux configs into `$HOME`, runs the shared setup |
+| `linux-setup.sh` | Symlinks the Linux configs into `$HOME` |
 | `windows-packages.ps1` | Installs tools with `winget`, sets up `delta` and `tldr` |
 | `windows-setup.ps1` | Copies the Windows configs into place |
 
