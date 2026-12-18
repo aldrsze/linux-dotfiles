@@ -25,7 +25,7 @@ first. Restart the terminal when they finish.
 ```
 linux/     i3, polybar, alacritty, rofi, btop, cava, bash, xinit
 windows/   Windows Terminal, PowerShell, Oh My Posh, VSCodium
-shared/    Neovim and VSCodium settings used on both systems
+shared/    VSCodium settings used on both systems
 scripts/   One installer per platform, plus two shared ones
 ```
 
@@ -36,9 +36,7 @@ scripts/   One installer per platform, plus two shared ones
 | `linux-packages.sh` | Installs Arch packages with `pacman`, then `fc-cache -fv` |
 | `linux-setup.sh` | Symlinks the Linux configs into `$HOME`, runs the shared setup |
 | `windows-packages.ps1` | Installs tools with `winget`, sets up `delta` and `tldr` |
-| `windows-setup.ps1` | Copies the Windows configs into place, runs the shared setup |
-| `shared-setup.sh` | Symlinks Neovim into `$HOME` (Linux) |
-| `shared-setup.ps1` | Copies Neovim into place (Windows) |
+| `windows-setup.ps1` | Copies the Windows configs into place |
 
 Linux uses symlinks, so editing the repo edits the live config. Windows uses
 copies, because symlinks there need admin rights.
@@ -47,7 +45,7 @@ copies, because symlinks there need admin rights.
 
 - i3wm with Polybar, Rofi, Alacritty, Btop and Cava
 - Bash (`.bashrc`) and `.xinitrc`
-- Neovim and VSCodium from `shared/`
+- VSCodium settings from `shared/`
 
 ## Windows
 
@@ -75,13 +73,12 @@ The package script also installs six tools:
 
 ## Shared
 
-Neovim and VSCodium settings work on both systems:
+The VSCodium settings work on both systems:
 
-| | Neovim | VSCodium |
-| --- | --- | --- |
-| Linux | `~/.config/nvim` | `~/.config/VSCodium/User/settings.json` |
-| Windows | `%LOCALAPPDATA%\nvim` | `%APPDATA%\VSCodium\User\settings.json` |
+| | VSCodium |
+| --- | --- |
+| Linux | `~/.config/VSCodium/User/settings.json` |
+| Windows | `%APPDATA%\VSCodium\User\settings.json` |
 
-On Windows, Neovim reads `%LOCALAPPDATA%\nvim`, not `~/.config`. The Windows
-VSCodium settings are the shared file plus two Windows-only keys, so change
-both when you edit one.
+The Windows VSCodium settings are the shared file plus two Windows-only keys,
+so change both when you edit one.

@@ -1,4 +1,4 @@
-# Copies my Windows dotfiles into place, then runs the shared setup.
+# Copies my Windows dotfiles into place.
 # Anything it replaces is copied to <name>.bak first.
 $ErrorActionPreference = "Stop"
 
@@ -30,6 +30,3 @@ Install-Item "$windows\powershell\pwsh\Microsoft.PowerShell_profile.ps1" "$env:U
 Install-Item "$windows\powershell\windows-powershell\Microsoft.PowerShell_profile.ps1" "$env:USERPROFILE\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1"
 Install-Item "$windows\ohmyposh\arch.omp.json" "$env:USERPROFILE\.config\ohmyposh\arch.omp.json"
 Install-Item "$windows\vscodium\user\settings.json" "$env:APPDATA\VSCodium\User\settings.json"
-
-# Neovim.
-& "$scripts\shared-setup.ps1"

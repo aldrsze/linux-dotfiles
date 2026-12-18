@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Links my Linux dotfiles into $HOME, then runs the shared setup.
+# Links my Linux dotfiles into $HOME.
 set -eu
 
 scripts="$(cd "$(dirname "$0")" && pwd)"
@@ -34,6 +34,3 @@ done
 
 # VSCodium: the shared settings, which have no Windows-only keys.
 link "$repo/shared/vscodium/user/settings.json" "$HOME/.config/VSCodium/User/settings.json"
-
-# Neovim.
-"$scripts/shared-setup.sh"
