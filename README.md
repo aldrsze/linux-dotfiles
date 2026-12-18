@@ -17,9 +17,9 @@ first. Restart the terminal when they finish.
 ## Layout
 
 ```
-linux/     i3, polybar, alacritty, rofi, btop, cava, bash, xinit
-shared/    VSCodium settings
-scripts/   Setup and packages scripts
+.bashrc, .xinitrc   files that sit in $HOME
+.config/            i3, polybar, alacritty, rofi, btop, cava, VSCodium
+scripts/            Setup and packages scripts
 ```
 
 ## Scripts
@@ -35,15 +35,12 @@ Linux uses symlinks, so editing the repo edits the live config.
 
 - i3wm with Polybar, Rofi, Alacritty, Btop and Cava
 - Bash (`.bashrc`) and `.xinitrc`
-- VSCodium settings from `shared/`
+- VSCodium settings
 
-## Shared
+## VSCodium
 
-The VSCodium settings work on both systems:
+The Linux settings live in `.config/VSCodium/User/settings.json` and
+`linux-setup.sh` symlinks them to `~/.config/VSCodium/User/settings.json`.
 
-| | VSCodium |
-| --- | --- |
-| Linux | `~/.config/VSCodium/User/settings.json` |
-
-The Windows copy in `windows-dotfiles` is the shared file plus two Windows-only
+The Windows copy in `windows-dotfiles` is the Linux file plus two Windows-only
 keys, so change both when you edit one.

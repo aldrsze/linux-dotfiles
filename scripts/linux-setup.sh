@@ -4,7 +4,6 @@ set -eu
 
 scripts="$(cd "$(dirname "$0")" && pwd)"
 repo="$(dirname "$scripts")"
-linux="$repo/linux"
 
 link() {
     local src="$1"
@@ -24,13 +23,13 @@ link() {
 mkdir -p "$HOME/.config"
 
 # Files that sit directly in $HOME.
-link "$linux/.bashrc" "$HOME/.bashrc"
-link "$linux/.xinitrc" "$HOME/.xinitrc"
+link "$repo/.bashrc" "$HOME/.bashrc"
+link "$repo/.xinitrc" "$HOME/.xinitrc"
 
 # App config folders.
 for folder in alacritty btop cava i3 polybar rofi; do
-    link "$linux/.config/$folder" "$HOME/.config/$folder"
+    link "$repo/.config/$folder" "$HOME/.config/$folder"
 done
 
-# VSCodium: the shared settings, which have no Windows-only keys.
-link "$repo/shared/vscodium/user/settings.json" "$HOME/.config/VSCodium/User/settings.json"
+# VSCodium: the Linux settings, which have no Windows-only keys.
+link "$repo/.config/VSCodium/User/settings.json" "$HOME/.config/VSCodium/User/settings.json"
