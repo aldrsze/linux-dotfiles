@@ -25,7 +25,7 @@ first. Restart the terminal when they finish.
 ```
 linux/     i3, polybar, alacritty, rofi, btop, cava, bash, xinit
 windows/   Windows Terminal, PowerShell, Oh My Posh, VSCodium
-shared/    Vim, Neovim, VSCodium settings used on both systems
+shared/    Neovim and VSCodium settings used on both systems
 scripts/   One installer per platform, plus two shared ones
 ```
 
@@ -37,8 +37,8 @@ scripts/   One installer per platform, plus two shared ones
 | `linux-setup.sh` | Symlinks the Linux configs into `$HOME`, runs the shared setup |
 | `windows-packages.ps1` | Installs tools with `winget`, sets up `delta` and `tldr` |
 | `windows-setup.ps1` | Copies the Windows configs into place, runs the shared setup |
-| `shared-setup.sh` | Symlinks Vim and Neovim into `$HOME` (Linux) |
-| `shared-setup.ps1` | Copies Vim and Neovim into place (Windows) |
+| `shared-setup.sh` | Symlinks Neovim into `$HOME` (Linux) |
+| `shared-setup.ps1` | Copies Neovim into place (Windows) |
 
 Linux uses symlinks, so editing the repo edits the live config. Windows uses
 copies, because symlinks there need admin rights.
@@ -47,12 +47,12 @@ copies, because symlinks there need admin rights.
 
 - i3wm with Polybar, Rofi, Alacritty, Btop and Cava
 - Bash (`.bashrc`) and `.xinitrc`
-- Vim, Neovim and VSCodium from `shared/`
+- Neovim and VSCodium from `shared/`
 
 ## Windows
 
 - Windows Terminal: JetBrainsMono Nerd Font, PowerShell 7 as the default
-  profile, acrylic background at 50% opacity, tabs and title bar hidden
+  profile, acrylic background at 80% opacity, tabs and title bar hidden
 - PowerShell 7: PSReadLine history predictions, PSCompletions Tab menus,
   `eza` as `ls`, `zoxide` for `z <folder>` jumps
 - Oh My Posh prompt: user@host, path, git branch with dirty markers, `>` turns
@@ -75,12 +75,12 @@ The package script also installs six tools:
 
 ## Shared
 
-Vim, Neovim and VSCodium settings work on both systems:
+Neovim and VSCodium settings work on both systems:
 
-| | Vim | Neovim | VSCodium |
-| --- | --- | --- | --- |
-| Linux | `~/.vim` | `~/.config/nvim` | `~/.config/VSCodium/User/settings.json` |
-| Windows | `%USERPROFILE%\.vim` | `%LOCALAPPDATA%\nvim` | `%APPDATA%\VSCodium\User\settings.json` |
+| | Neovim | VSCodium |
+| --- | --- | --- |
+| Linux | `~/.config/nvim` | `~/.config/VSCodium/User/settings.json` |
+| Windows | `%LOCALAPPDATA%\nvim` | `%APPDATA%\VSCodium\User\settings.json` |
 
 On Windows, Neovim reads `%LOCALAPPDATA%\nvim`, not `~/.config`. The Windows
 VSCodium settings are the shared file plus two Windows-only keys, so change
