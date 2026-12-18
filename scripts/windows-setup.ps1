@@ -31,5 +31,5 @@ Install-Item "$windows\powershell\windows-powershell\Microsoft.PowerShell_profil
 Install-Item "$windows\ohmyposh\arch.omp.json" "$env:USERPROFILE\.config\ohmyposh\arch.omp.json"
 Install-Item "$windows\vscodium\user\settings.json" "$env:APPDATA\VSCodium\User\settings.json"
 
-# Vim and neovim.
+# Neovim.
 & "$scripts\shared-setup.ps1"

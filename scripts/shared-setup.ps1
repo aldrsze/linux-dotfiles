@@ -1,4 +1,4 @@
-# Copies the shared dotfiles (vim, neovim) into place.
+# Copies the shared neovim config into place.
 # Anything it replaces is copied to <name>.bak first.
 $ErrorActionPreference = "Stop"
 
@@ -22,8 +22,6 @@ function Install-Item {
     Copy-Item $Source $Target -Recurse -Force
     Write-Host "installed $Target"
 }
-
-Install-Item "$shared\.vim" "$env:USERPROFILE\.vim"
 
 # Neovim on Windows reads its config from %LOCALAPPDATA%\nvim, not ~/.config.
 Install-Item "$shared\.config\nvim" "$env:LOCALAPPDATA\nvim"

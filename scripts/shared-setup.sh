@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Links the shared dotfiles (vim, neovim) into $HOME.
+# Links the shared neovim config into $HOME.
 set -eu
 
 scripts="$(cd "$(dirname "$0")" && pwd)"
@@ -22,5 +22,4 @@ link() {
 
 mkdir -p "$HOME/.config"
 
-link "$shared/.vim" "$HOME/.vim"
 link "$shared/.config/nvim" "$HOME/.config/nvim"

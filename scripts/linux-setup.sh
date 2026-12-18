@@ -35,5 +35,5 @@ done
 # VSCodium: the shared settings, which have no Windows-only keys.
 link "$repo/shared/vscodium/user/settings.json" "$HOME/.config/VSCodium/User/settings.json"
 
-# Vim and neovim.
+# Neovim.
 "$scripts/shared-setup.sh"
