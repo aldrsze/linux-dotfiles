@@ -1,7 +1,6 @@
 # Dotfiles
 
 Configs for Arch Linux (i3wm) and the scripts that put them in place.
-Windows configs live in their own repo, `windows-dotfiles`.
 
 ## Install
 
@@ -26,9 +25,7 @@ scripts/            Setup and packages scripts
 | Script | What it does |
 | --- | --- |
 | `linux-packages.sh` | Installs Arch packages with `pacman`, then `fc-cache -fv` |
-| `linux-setup.sh` | Symlinks the Linux configs into `$HOME` |
-
-Linux uses symlinks, so editing the repo edits the live config.
+| `linux-setup.sh` | Copies the Linux configs into `$HOME` |
 
 ## Linux
 
@@ -39,7 +36,4 @@ Linux uses symlinks, so editing the repo edits the live config.
 ## VSCodium
 
 The Linux settings live in `.config/VSCodium/User/settings.json` and
-`linux-setup.sh` symlinks them to `~/.config/VSCodium/User/settings.json`.
-
-The Windows copy in `windows-dotfiles` is the Linux file plus two Windows-only
-keys, so change both when you edit one.
+`linux-setup.sh` copies them to `~/.config/VSCodium/User/settings.json`.
