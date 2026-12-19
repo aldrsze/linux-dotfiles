@@ -6,9 +6,8 @@ Windows configs live in their own repo, `windows-dotfiles`.
 ## Install
 
 ```bash
-git clone https://github.com/aldrsze/linux-dotfiles.git ~/linux-dotfiles
-~/linux-dotfiles/scripts/linux-packages.sh
-~/linux-dotfiles/scripts/linux-setup.sh
+curl -fsSL https://raw.githubusercontent.com/aldrsze/linux-dotfiles/main/scripts/linux-packages.sh | bash
+curl -fsSL https://raw.githubusercontent.com/aldrsze/linux-dotfiles/main/scripts/linux-setup.sh | bash
 ```
 
 Both are safe to run twice. Anything they replace is moved to `<name>.bak`
