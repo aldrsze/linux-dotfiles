@@ -5,8 +5,8 @@ Configs for Arch Linux (i3wm) and the scripts that put them in place.
 ## Install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/aldrsze/linux-dotfiles/main/scripts/linux-packages.sh | bash
-curl -fsSL https://raw.githubusercontent.com/aldrsze/linux-dotfiles/main/scripts/linux-setup.sh | bash
+curl -fsSL "https://raw.githubusercontent.com/aldrsze/linux-dotfiles/main/scripts/linux-packages.sh" | bash
+curl -fsSL "https://raw.githubusercontent.com/aldrsze/linux-dotfiles/main/scripts/linux-setup.sh" | bash
 ```
 
 Both are safe to run twice. Anything they replace is moved to `<name>.bak`
