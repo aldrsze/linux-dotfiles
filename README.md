@@ -24,7 +24,7 @@ scripts/            Setup and packages scripts
 
 | Script | What it does |
 | --- | --- |
-| `linux-packages.sh` | Installs Arch packages with `pacman`, then `fc-cache -fv` |
+| `linux-packages.sh` | Installs Arch packages with `pacman`, sets git's pager to `delta`, then `fc-cache -fv` |
 | `linux-setup.sh` | Copies the Linux configs into `$HOME` |
 
 ## Linux
@@ -32,6 +32,14 @@ scripts/            Setup and packages scripts
 - i3wm with Polybar, Rofi, Kitty, Btop and Cava
 - Bash (`.bashrc`) and `.xinitrc`
 - VSCodium settings
+
+## Terminal tools
+
+- Kitty terminal, Neovim/Vim
+- `fzf`, `ripgrep`, `fd`
+- `eza` (used as `ls`), `zoxide` (`z`), `yazi`
+- `bat`, `delta` (git pager), `starship` prompt
+- `.bashrc` wires up `eza`, `zoxide`, `starship`, and `fzf`
 
 ## VSCodium
 
