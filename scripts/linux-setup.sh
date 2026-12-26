@@ -32,4 +32,5 @@ for folder in kitty btop cava i3 polybar rofi; do
     install_item "$repo/.config/$folder" "$HOME/.config/$folder"
 done
 
+install_item "$repo/.config/starship.toml" "$HOME/.config/starship.toml"
 install_item "$repo/.config/VSCodium/User/settings.json" "$HOME/.config/VSCodium/User/settings.json"
