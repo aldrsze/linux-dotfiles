@@ -34,3 +34,8 @@ done
 
 install_item "$repo/.config/starship.toml" "$HOME/.config/starship.toml"
 install_item "$repo/.config/VSCodium/User/settings.json" "$HOME/.config/VSCodium/User/settings.json"
+
+login_shell="$(getent passwd "$(id -un)" | cut -d: -f7)"
+if [ "$login_shell" != "/usr/bin/fish" ]; then
+    echo "Login shell is $login_shell. To use fish: chsh -s /usr/bin/fish"
+fi

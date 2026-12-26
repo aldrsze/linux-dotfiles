@@ -33,6 +33,11 @@ scripts/            Setup and packages scripts
 - Bash (`.bashrc`), Fish (`.config/fish`), and `.xinitrc`
 - VSCodium settings
 
+## Fish shell
+
+`linux-setup.sh` copies `.config/fish/config.fish` but does not change your login shell.
+Switch once per machine with `chsh -s /usr/bin/fish`, then log out and back in.
+
 ## Terminal tools
 
 - Kitty terminal, Neovim/Vim
