@@ -5,7 +5,7 @@
 # If not running interactively, don't do anything
 [[ $- != *i* ]] && return
 
-alias ls='ls --color=auto'
+alias ls='eza -l --git -h --icons'
 alias grep='grep --color=auto'
 PS1='[\u@\h \W]\$ '
 
@@ -30,3 +30,9 @@ export PATH="/home/aldrsze/.local/bin:$PATH"
 
 export XCURSOR_SIZE=16
 export XCURSOR_THEME=Adwaita
+
+# z <folder> jumps to a folder I have visited before.
+eval "$(zoxide init bash)"
+
+# Prompt from starship, so it has to be last.
+eval "$(starship init bash)"
