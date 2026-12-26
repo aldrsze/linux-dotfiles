@@ -16,7 +16,7 @@ first. Restart the terminal when they finish.
 
 ```
 .bashrc, .xinitrc   files that sit in $HOME
-.config/            i3, polybar, alacritty, rofi, btop, cava, VSCodium
+.config/            i3, polybar, kitty, rofi, btop, cava, VSCodium
 scripts/            Setup and packages scripts
 ```
 
@@ -29,7 +29,7 @@ scripts/            Setup and packages scripts
 
 ## Linux
 
-- i3wm with Polybar, Rofi, Alacritty, Btop and Cava
+- i3wm with Polybar, Rofi, Kitty, Btop and Cava
 - Bash (`.bashrc`) and `.xinitrc`
 - VSCodium settings
 

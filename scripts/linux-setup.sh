@@ -28,7 +28,7 @@ mkdir -p "$HOME/.config"
 install_item "$repo/.bashrc" "$HOME/.bashrc"
 install_item "$repo/.xinitrc" "$HOME/.xinitrc"
 
-for folder in alacritty btop cava i3 polybar rofi; do
+for folder in kitty btop cava i3 polybar rofi; do
     install_item "$repo/.config/$folder" "$HOME/.config/$folder"
 done
 
